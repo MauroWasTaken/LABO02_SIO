@@ -44,7 +44,6 @@ public final class DSATURColoring implements ColoringAlgorithm {
 
             for (int k = 0; k < graph.vertexCount(); k++) {
                 if (colors[k] != -1) continue;
-                //todo turn into function
                 if (satur[k] > satur[u]){
                     u = k;
                 } else if (satur[k] == satur[u]) {
