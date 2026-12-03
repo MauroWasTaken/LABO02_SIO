@@ -1,0 +1,137 @@
+EX_SERIE1_4_a [n=8, m=13, ∆=4, D=0.4642857142857143]
+  DSATURColoring       3 couleurs     16,82 µs  OK
+  LargestFirstColoring     4 couleurs     24,49 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 25,000000% 
+  Augmentation relative entre DSATUR sur le temps     : -31,316662% 
+
+Flat1000_50 [n=1000, m=245000, ∆=520, D=0.4904904904904905]
+  DSATURColoring     114 couleurs   6049,89 µs  OK
+  LargestFirstColoring   123 couleurs   3840,91 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 7,317073% 
+  Augmentation relative entre DSATUR sur le temps     : 57,511998% 
+
+Flat1000_60 [n=1000, m=245830, ∆=524, D=0.49215215215215213]
+  DSATURColoring     114 couleurs   4879,99 µs  OK
+  LargestFirstColoring   121 couleurs   1927,66 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 5,785124% 
+  Augmentation relative entre DSATUR sur le temps     : 153,156600% 
+
+Flat1000_76 [n=1000, m=246708, ∆=532, D=0.4939099099099099]
+  DSATURColoring     115 couleurs   4904,47 µs  OK
+  LargestFirstColoring   123 couleurs   1848,31 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 6,504065% 
+  Augmentation relative entre DSATUR sur le temps     : 165,349225% 
+
+Queen08_08 [n=64, m=728, ∆=27, D=0.3611111111111111]
+  DSATURColoring      12 couleurs     14,56 µs  OK
+  LargestFirstColoring    13 couleurs      2,33 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 7,692308% 
+  Augmentation relative entre DSATUR sur le temps     : 524,996780% 
+
+Queen10_10 [n=100, m=1470, ∆=35, D=0.296969696969697]
+  DSATURColoring      14 couleurs     22,29 µs  OK
+  LargestFirstColoring    17 couleurs      3,78 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 17,647059% 
+  Augmentation relative entre DSATUR sur le temps     : 490,266635% 
+
+Queen12_12 [n=144, m=2596, ∆=43, D=0.25213675213675213]
+  DSATURColoring      16 couleurs     70,04 µs  OK
+  LargestFirstColoring    19 couleurs      4,51 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 15,789474% 
+  Augmentation relative entre DSATUR sur le temps     : 1453,906735% 
+
+Queen16_16 [n=256, m=6320, ∆=59, D=0.19362745098039216]
+  DSATURColoring      23 couleurs    181,29 µs  OK
+  LargestFirstColoring    27 couleurs     29,00 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 14,814815% 
+  Augmentation relative entre DSATUR sur le temps     : 525,149399% 
+
+R1000_1 [n=1000, m=49980, ∆=138, D=0.10006006006006006]
+  DSATURColoring      52 couleurs   1766,71 µs  OK
+  LargestFirstColoring    58 couleurs    357,93 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 10,344828% 
+  Augmentation relative entre DSATUR sur le temps     : 393,584441% 
+
+R1000_5 [n=1000, m=249863, ∆=807, D=0.5002262262262263]
+  DSATURColoring     255 couleurs   3156,39 µs  OK
+  LargestFirstColoring   278 couleurs   1279,76 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 8,273381% 
+  Augmentation relative entre DSATUR sur le temps     : 146,638492% 
+
+R1000_9 [n=1000, m=449626, ∆=999, D=0.9001521521521522]
+  DSATURColoring     610 couleurs   3765,13 µs  OK
+  LargestFirstColoring   609 couleurs   1658,11 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : -0,164204% 
+  Augmentation relative entre DSATUR sur le temps     : 127,074009% 
+
+R2000_1 [n=2000, m=200053, ∆=268, D=0.10007653826913457]
+  DSATURColoring      91 couleurs   6702,89 µs  OK
+  LargestFirstColoring   112 couleurs   1379,64 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 18,750000% 
+  Augmentation relative entre DSATUR sur le temps     : 385,842344% 
+
+R2000_5 [n=2000, m=999515, ∆=1625, D=0.500007503751876]
+  DSATURColoring     519 couleurs  15101,14 µs  OK
+  LargestFirstColoring   542 couleurs   6063,57 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 4,243542% 
+  Augmentation relative entre DSATUR sur le temps     : 149,047002% 
+
+R2000_9 [n=2000, m=1799047, ∆=1999, D=0.8999734867433716]
+  DSATURColoring    1232 couleurs  21525,33 µs  OK
+  LargestFirstColoring  1221 couleurs   7247,72 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : -0,900901% 
+  Augmentation relative entre DSATUR sur le temps     : 196,994269% 
+
+R4000_1 [n=4000, m=800073, ∆=509, D=0.10003413353338335]
+  DSATURColoring     172 couleurs  29581,82 µs  OK
+  LargestFirstColoring   229 couleurs   6323,56 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 24,890830% 
+  Augmentation relative entre DSATUR sur le temps     : 367,803255% 
+
+R4000_5 [n=4000, m=3998358, ∆=3278, D=0.4999197299324831]
+  DSATURColoring    1012 couleurs  72426,33 µs  OK
+  LargestFirstColoring  1059 couleurs  24673,94 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 4,438149% 
+  Augmentation relative entre DSATUR sur le temps     : 193,533696% 
+
+R4000_9 [n=4000, m=7199158, ∆=3999, D=0.9001197799449863]
+  DSATURColoring    2456 couleurs  82472,36 µs  OK
+  LargestFirstColoring  2430 couleurs  30016,52 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : -1,069959% 
+  Augmentation relative entre DSATUR sur le temps     : 174,756552% 
+
+R500_1 [n=500, m=12481, ∆=79, D=0.10004809619238476]
+  DSATURColoring      30 couleurs    466,21 µs  OK
+  LargestFirstColoring    33 couleurs     75,27 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 9,090909% 
+  Augmentation relative entre DSATUR sur le temps     : 519,368681% 
+
+R500_5 [n=500, m=62366, ∆=391, D=0.49992785571142284]
+  DSATURColoring     134 couleurs    938,37 µs  OK
+  LargestFirstColoring   140 couleurs    321,30 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 4,285714% 
+  Augmentation relative entre DSATUR sur le temps     : 192,057608% 
+
+R500_9 [n=500, m=112302, ∆=499, D=0.9002164328657315]
+  DSATURColoring     313 couleurs   1095,05 µs  OK
+  LargestFirstColoring   316 couleurs    388,89 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 0,949367% 
+  Augmentation relative entre DSATUR sur le temps     : 181,583018% 
+
+R8000_1 [n=8000, m=3199456, ∆=1023, D=0.09999549943742968]
+  DSATURColoring     339 couleurs  130676,57 µs  OK
+  LargestFirstColoring   449 couleurs  25127,34 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 24,498886% 
+  Augmentation relative entre DSATUR sur le temps     : 420,057333% 
+
+R8000_5 [n=8000, m=15994563, ∆=6548, D=0.4998925803225403]
+  DSATURColoring    2050 couleurs  285246,24 µs  OK
+  LargestFirstColoring  2107 couleurs  88029,91 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : 2,705268% 
+  Augmentation relative entre DSATUR sur le temps     : 224,033308% 
+
+R8000_9 [n=8000, m=28805651, ∆=7999, D=0.9002891298912364]
+  DSATURColoring    4877 couleurs  525014,59 µs  OK
+  LargestFirstColoring  4842 couleurs  136012,66 µs  OK
+  Gain relatif de DSATUR sur LF sur les couleurs      : -0,722842% 
+  Augmentation relative entre DSATUR sur le temps     : 286,004199% 

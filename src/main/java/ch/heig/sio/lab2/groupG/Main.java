@@ -25,12 +25,11 @@ public final class Main {
     algorithms.add(new DSATURColoring());
     algorithms.add(new LargestFirstColoring());
 
-    //lecture des fichiers
     List<Path> files;
     try (Stream<Path> stream = Files.list(dataDir)) {
       files = stream.filter(p -> p.toString().endsWith(".txt")).sorted().toList();
     }
-    //traitemenet
+
     for (Path file : files) {
       Graph graph;
       //verification de validité du graph
